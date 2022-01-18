@@ -1,18 +1,19 @@
 **Use case 14** is dedicated to information regarding loading and unloading areas.
 
-This use case allows the providers to send information in real time to the loading and unloading areas.
+This use case aims to collect and publish in a centralized and homogeneous way the information related to the loading and unloading areas of the different cities/municipalities of the national territory. It allows suppliers to send information to the DGT 3.0 platform in real time about the characteristics that limit loading and unloading areas. Consumers will be able to publish the information in their information systems accessible by the end user, allowing the latter to anticipate loading and unloading areas in advance in the development of their trajectory.
 
-The platform has a functionality for the **publication (sending)** of information through a REST API.
+The platform has a functionality for  **publication (sending)** and a functionality for **subscription (consumption)** of information through a REST API.
 
 The publication functionality requires an access certificate that must be requested and supplied by DGT 3.0. This certificate, if not already requested, must be requested to *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
 
 Below are the URLs with which each functionality is accessed:
 
-| Mode        | URL                                    | Description                                            |
-| ----------- | -------------------------------------- | ------------------------------------------------------ |
-| Publication | https://pre.cmobility30.es/use-case-14 | Client integration environment endpoint for publishing |
+| Mode                   | URL                                    | Description                                                                                                            |
+| ---------------------- | -------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| Publication            | https://pre.cmobility30.es/use-case-14 | Client integration environment endpoint for publishing (certain publishing methods will be accessible for consumption) |
+| Suscription (Consumer) | https://pre.cmobility30.es/use-case-14 | Integration environment endpoint for subscription                                                                      |
 
-The functionality is described below.
+The functionalities are described below:
 
 ## Publication
 
@@ -22,13 +23,21 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [General · (cmobility30.es)](https://gitlab.cs.cmobility30.es/dgt3.0_esp/general/-/wikis/home)
 
-- The structure of the event can be seen here:
+- Information regarding the specific methods of the use case:
 
-> [Event](publicacion/Event)
+> [Publication methods](publicacion/Methods)
+
+**Note:** *Some publication methods for obtaining information may also be used by consumers.*
+
+## Suscription (Consumer)
+
+This use case has a REST API for data consumption by the companies that request it. Details of this can be found in the following sections:
 
 - Information regarding the specific methods of the use case:
 
-> [Methods](publicacion/Methods)
+> [Suscription methods](suscripcion/Methods)
+
+
 
 ## Errors
 
