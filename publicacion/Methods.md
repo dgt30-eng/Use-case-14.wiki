@@ -16,6 +16,10 @@ These *endpoints* are use case methods that have the objective of creating, obta
       "postalCode":1,
       "timetable":"abc",
       "capacity":0,
+      "width": 2.5,
+      "length": 4.7,
+      "observations": "Observaciones",
+      "timestamp": "2023-09-26 00:00:00",
       "geoJsonAddress":{
           "type":"Polygon",
           "coordinates":[
@@ -47,6 +51,10 @@ The event is the main part of this data ingestion API. With this event it will b
       "postalCode":1,
       "timetable":"newTimeTable",
       "capacity":0,
+      "width": 2.5,
+      "length": 4.7,
+      "observations": "Observaciones",
+      "timestamp": "2023-09-26 00:00:00",
       "geoJsonAddress":{
           "type":"Polygon",
           "coordinates":[
@@ -94,6 +102,7 @@ The event is the main part of this data ingestion API. With this event it will b
           "municipalityIneCode": 50297,
           "loadingAreaId": "1",
           "postalCode": 1,
+          "observations": "Observaciones",
           "address": "abcdef",
           "timetable": "newTimeTable",
           "capacity": 0,
@@ -106,15 +115,19 @@ The event is the main part of this data ingestion API. With this event it will b
                   [-0.864453,41.646200],[-0.864299,41.646176]
               ]
             ]
-          }
+          },
+          "timestamp": "2023-09-26 00:00:00"
       },
       {
           "municipalityIneCode": 50297,
           "loadingAreaId": "2",
           "postalCode": 1,
+          "observations": "Observaciones",
           "address": "abcdefg",
           "timetable": "abc",
           "capacity": 10,
+          "length": 4.7,
+          "width": 2.5,
           "geoJsonAddress": {
               "type": "Polygon",
               "coordinates": [
@@ -124,7 +137,8 @@ The event is the main part of this data ingestion API. With this event it will b
                   [-0.864453,41.646200],[-0.864299,41.646176]
               ]
             ]
-          }
+          },
+          "timestamp": "2023-09-26 00:00:00"
       }
   ]
   ```
@@ -155,7 +169,8 @@ The event is the main part of this data ingestion API. With this event it will b
                   [-0.864453,41.646200],[-0.864299,41.646176]
               ]
             ]
-          }
+          },
+          "timestamp": "2023-09-26 00:00:00"
       }
   ]
   ```
