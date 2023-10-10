@@ -17,6 +17,10 @@
           "address": "abcdef",
           "timetable": "newTimeTable",
           "capacity": 0,
+          "width": 2.5,
+          "length": 4.7,
+          "observations": "Observaciones",
+          "timestamp": "2023-09-26 00:00:00",
           "geoJsonAddress": {
               "type": "Polygon",
               "coordinates": [
@@ -35,6 +39,10 @@
           "address": "abcdefg",
           "timetable": "abc",
           "capacity": 10,
+          "width": 2.5,
+          "length": 4.7,
+          "observations": "Observaciones",
+          "timestamp": "2023-09-26 00:00:00",
           "geoJsonAddress": {
               "type": "Polygon",
               "coordinates": [
@@ -66,6 +74,10 @@
           "address": "abcdef",
           "timetable": "newTimeTable",
           "capacity": 0,
+          "width": 2.5,
+          "length": 4.7,
+          "observations": "Observaciones",
+          "timestamp": "2023-09-26 00:00:00",
           "geoJsonAddress": {
               "type": "Polygon",
               "coordinates": [
