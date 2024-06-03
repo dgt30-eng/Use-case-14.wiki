@@ -2,8 +2,8 @@
 
 **Publication**
 
-- [Event](publicacion/Event)
+- [Event](Event)
 
-- [Methods](publicacion/Methods)
+- [Methods](publicacion-Methods)
 
 - [FAQ](publicacion/FAQ)
